@@ -1,0 +1,7 @@
+# MetaEditor / Strategy Tester build artifacts
+*.log
+*.ex5
+
+# OS
+Thumbs.db
+.DS_Store
